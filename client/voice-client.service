@@ -1,0 +1,21 @@
+[Unit]
+Description=Voice Assistant Client - Audio Streaming Service
+After=network.target sound.target
+
+[Service]
+Type=simple
+User=%USER%
+WorkingDirectory=%INSTALL_DIR%
+Environment="PATH=%INSTALL_DIR%/.venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart="%INSTALL_DIR%/.venv/bin/python" "%INSTALL_DIR%/client.py"
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

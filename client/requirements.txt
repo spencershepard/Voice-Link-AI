@@ -1,0 +1,11 @@
+asyncio==4.0.0
+cffi==2.0.0
+cryptography==43.0.0
+dotenv==0.9.9
+numpy  # Numpy installation on some linux systems may be easiest with package manager (e.g. apt-get install python3-numpy). Then create a virtualenv with --system-site-packages
+pathlib==1.0.1
+pycparser==2.23
+python-dotenv==1.2.1
+sounddevice==0.5.3
+soundfile==0.13.1
+websockets==15.0.1
